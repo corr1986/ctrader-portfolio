@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 30/11/2026 10:58 UTC*
+*Aggiornato: 30/11/2026 11:28 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,8 +9,8 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2891.95 EUR |
-| Equity | 2902.71 EUR |
-| P&L non realizzato | +10.76 EUR |
+| Equity | 2903.43 EUR |
+| P&L non realizzato | +11.48 EUR |
 | P&L realizzato totale | +1276.72 EUR |
 | Posizioni aperte | 3 |
 | Trade chiusi totali | 460 (353W / 107L) |
@@ -22,17 +22,17 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Signal | 3 | +10.76 EUR | +0.37% |
-| **Totale** | **3** | **+10.76 EUR** | **+0.37%** |
+| TRFX Signal | 3 | +11.48 EUR | +0.40% |
+| **Totale** | **3** | **+11.48 EUR** | **+0.40%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| CADCHF | Buy | 0.02 | 0.58658 | 0.58783 | +5.06 EUR | 12.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.58783 | -5.07 EUR | -30.9 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.58783 | +10.77 EUR | 43.4 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.58794 | +5.30 EUR | 13.6 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.58794 | -4.83 EUR | -29.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.58794 | +11.01 EUR | 44.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
 
 ---
 
