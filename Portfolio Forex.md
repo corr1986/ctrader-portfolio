@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 30/11/2026 13:28 UTC*
+*Aggiornato: 30/11/2026 13:58 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,8 +9,8 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2891.95 EUR |
-| Equity | 2908.23 EUR |
-| P&L non realizzato | +16.28 EUR |
+| Equity | 2908.80 EUR |
+| P&L non realizzato | +16.85 EUR |
 | P&L realizzato totale | +1276.72 EUR |
 | Posizioni aperte | 5 |
 | Trade chiusi totali | 460 (353W / 107L) |
@@ -22,20 +22,20 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Signal | 3 | +13.00 EUR | +0.45% |
-| Altro | 2 | +3.28 EUR | +0.11% |
-| **Totale** | **5** | **+16.28 EUR** | **+0.56%** |
+| TRFX Signal | 3 | +20.39 EUR | +0.71% |
+| Altro | 2 | -3.54 EUR | -0.12% |
+| **Totale** | **5** | **+16.85 EUR** | **+0.58%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| CADCHF | Buy | 0.02 | 0.58658 | 0.58817 | +5.81 EUR | 15.9 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.58817 | -4.33 EUR | -27.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.58817 | +11.52 EUR | 46.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| EURUSD | Buy | 0.06 | 1.08964 | 1.09000 | +1.64 EUR | 3.6 | 1.08715 | 1.11050 | — |
-| EURUSD | Buy | 0.06 | 1.08964 | 1.09000 | +1.64 EUR | 3.6 | 1.08715 | 1.09350 | — |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.58930 | +8.27 EUR | 27.2 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.58930 | -1.86 EUR | -16.2 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.58930 | +13.98 EUR | 58.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| EURUSD | Buy | 0.06 | 1.08964 | 1.08938 | -1.77 EUR | -2.6 | 1.08715 | 1.11050 | — |
+| EURUSD | Buy | 0.06 | 1.08964 | 1.08938 | -1.77 EUR | -2.6 | 1.08715 | 1.09350 | — |
 
 ---
 
