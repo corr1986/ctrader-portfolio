@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 30/11/2026 14:58 UTC*
+*Aggiornato: 30/11/2026 15:58 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,8 +9,8 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2891.95 EUR |
-| Equity | 2907.28 EUR |
-| P&L non realizzato | +15.33 EUR |
+| Equity | 2899.14 EUR |
+| P&L non realizzato | +7.19 EUR |
 | P&L realizzato totale | +1276.72 EUR |
 | Posizioni aperte | 5 |
 | Trade chiusi totali | 460 (353W / 107L) |
@@ -22,20 +22,20 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Signal | 3 | +26.93 EUR | +0.93% |
-| Altro | 2 | -11.60 EUR | -0.40% |
-| **Totale** | **5** | **+15.33 EUR** | **+0.53%** |
+| TRFX Signal | 3 | +27.39 EUR | +0.95% |
+| Altro | 2 | -20.20 EUR | -0.70% |
+| **Totale** | **5** | **+7.19 EUR** | **+0.25%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59030 | +10.45 EUR | 37.2 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59030 | +0.33 EUR | -6.2 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59030 | +16.15 EUR | 68.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| EURUSD | Buy | 0.06 | 1.08964 | 1.08865 | -5.80 EUR | -9.9 | 1.08715 | 1.11050 | — |
-| EURUSD | Buy | 0.06 | 1.08964 | 1.08865 | -5.80 EUR | -9.9 | 1.08715 | 1.09350 | — |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59037 | +10.60 EUR | 37.9 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59037 | +0.48 EUR | -5.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59037 | +16.31 EUR | 68.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| EURUSD | Buy | 0.06 | 1.08964 | 1.08787 | -10.10 EUR | -17.7 | 1.08715 | 1.11050 | — |
+| EURUSD | Buy | 0.06 | 1.08964 | 1.08787 | -10.10 EUR | -17.7 | 1.08715 | 1.09350 | — |
 
 ---
 
