@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 02/12/2026 13:28 UTC*
+*Aggiornato: 02/12/2026 13:58 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,8 +9,8 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2877.09 EUR |
-| Equity | 2974.52 EUR |
-| P&L non realizzato | +97.43 EUR |
+| Equity | 2981.89 EUR |
+| P&L non realizzato | +104.80 EUR |
 | P&L realizzato totale | +1261.86 EUR |
 | Posizioni aperte | 5 |
 | Trade chiusi totali | 463 (354W / 109L) |
@@ -22,21 +22,21 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Extra | 1 | -2.50 EUR | -0.09% |
-| TRFX Signal | 3 | +65.90 EUR | +2.29% |
-| Altro | 1 | +34.03 EUR | +1.18% |
-| **Totale** | **5** | **+97.43 EUR** | **+3.39%** |
+| TRFX Extra | 1 | -3.25 EUR | -0.11% |
+| TRFX Signal | 3 | +68.66 EUR | +2.39% |
+| Altro | 1 | +39.39 EUR | +1.37% |
+| **Totale** | **5** | **+104.80 EUR** | **+3.64%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| AUDNZD | Sell | 0.02 | 1.22000 | 1.22227 | -2.50 EUR | -22.7 | 1.25500 | 1.17000 | TRFX_EXTRA |
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59626 | +23.43 EUR | 96.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59626 | +13.38 EUR | 53.4 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59626 | +29.09 EUR | 127.7 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| US100 | Buy | 0.23 | 27278.50000 | 27439.15000 | +34.03 EUR | 1606.5 | 27278.50000 | 27522.96000 | FoundXGold |
+| AUDNZD | Sell | 0.02 | 1.22000 | 1.22303 | -3.25 EUR | -30.3 | 1.25500 | 1.17000 | TRFX_EXTRA |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59669 | +24.35 EUR | 101.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59669 | +14.30 EUR | 57.7 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59669 | +30.01 EUR | 132.0 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| US100 | Buy | 0.23 | 27278.50000 | 27464.40000 | +39.39 EUR | 1859.0 | 27278.50000 | 27522.96000 | FoundXGold |
 
 ---
 
