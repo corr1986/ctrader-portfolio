@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 02/12/2026 14:28 UTC*
+*Aggiornato: 02/12/2026 15:28 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -8,12 +8,12 @@
 ## Riepilogo
 | Voce | Valore |
 |---|---|
-| Balance | 2877.09 EUR |
-| Equity | 2959.27 EUR |
-| P&L non realizzato | +82.18 EUR |
-| P&L realizzato totale | +1261.86 EUR |
-| Posizioni aperte | 5 |
-| Trade chiusi totali | 463 (354W / 109L) |
+| Balance | 2877.12 EUR |
+| Equity | 2942.68 EUR |
+| P&L non realizzato | +65.56 EUR |
+| P&L realizzato totale | +1261.89 EUR |
+| Posizioni aperte | 4 |
+| Trade chiusi totali | 464 (355W / 109L) |
 | Win Rate | 76.5% |
 
 ---
@@ -22,21 +22,19 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Extra | 1 | -3.52 EUR | -0.12% |
-| TRFX Signal | 3 | +67.24 EUR | +2.34% |
-| Altro | 1 | +18.25 EUR | +0.63% |
-| **Totale** | **5** | **+81.97 EUR** | **+2.85%** |
+| TRFX Extra | 1 | -3.09 EUR | -0.11% |
+| TRFX Signal | 3 | +68.65 EUR | +2.39% |
+| **Totale** | **4** | **+65.56 EUR** | **+2.28%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| AUDNZD | Sell | 0.02 | 1.22000 | 1.22329 | -3.52 EUR | -32.9 | 1.25500 | 1.17000 | TRFX_EXTRA |
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59647 | +23.90 EUR | 98.9 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59647 | +13.81 EUR | 55.4 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59646 | +29.53 EUR | 129.7 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| US100 | Buy | 0.23 | 27278.50000 | 27364.65000 | +18.25 EUR | 861.5 | 27278.50000 | 27522.96000 | FoundXGold |
+| AUDNZD | Sell | 0.02 | 1.22000 | 1.22286 | -3.09 EUR | -28.6 | 1.25500 | 1.17000 | TRFX_EXTRA |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59667 | +24.35 EUR | 100.9 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59667 | +14.28 EUR | 57.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59667 | +30.02 EUR | 131.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
 
 ---
 
