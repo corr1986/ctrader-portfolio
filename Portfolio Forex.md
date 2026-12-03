@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 03/12/2026 08:58 UTC*
+*Aggiornato: 03/12/2026 09:28 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,8 +9,8 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2891.03 EUR |
-| Equity | 2976.06 EUR |
-| P&L non realizzato | +85.03 EUR |
+| Equity | 2970.17 EUR |
+| P&L non realizzato | +79.14 EUR |
 | P&L realizzato totale | +1275.80 EUR |
 | Posizioni aperte | 5 |
 | Trade chiusi totali | 465 (356W / 109L) |
@@ -22,21 +22,21 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Extra | 1 | -7.98 EUR | -0.28% |
-| TRFX Signal | 3 | +66.10 EUR | +2.29% |
-| Altro | 1 | +26.91 EUR | +0.93% |
-| **Totale** | **5** | **+85.03 EUR** | **+2.94%** |
+| TRFX Extra | 1 | -8.19 EUR | -0.28% |
+| TRFX Signal | 3 | +65.74 EUR | +2.27% |
+| Altro | 1 | +21.59 EUR | +0.75% |
+| **Totale** | **5** | **+79.14 EUR** | **+2.74%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| AUDNZD | Sell | 0.02 | 1.22000 | 1.22744 | -7.98 EUR | -74.4 | 1.25500 | 1.17000 | TRFX_EXTRA |
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59619 | +23.50 EUR | 96.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59619 | +13.42 EUR | 52.7 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59619 | +29.18 EUR | 127.0 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| XAUUSD | Sell | 0.01 | 3685.01000 | 3655.83000 | +26.91 EUR | 2918.0 | 3684.85000 | 3600.00000 | — |
+| AUDNZD | Sell | 0.02 | 1.22000 | 1.22765 | -8.19 EUR | -76.5 | 1.25500 | 1.17000 | TRFX_EXTRA |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59613 | +23.38 EUR | 95.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59613 | +13.30 EUR | 52.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59613 | +29.06 EUR | 126.4 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| XAUUSD | Sell | 0.01 | 3685.01000 | 3661.59000 | +21.59 EUR | 2342.0 | 3684.85000 | 3600.00000 | — |
 
 ---
 
