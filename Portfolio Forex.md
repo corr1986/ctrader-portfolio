@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 03/12/2026 15:28 UTC*
+*Aggiornato: 03/12/2026 15:58 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -8,13 +8,13 @@
 ## Riepilogo
 | Voce | Valore |
 |---|---|
-| Balance | 2869.09 EUR |
-| Equity | 2926.19 EUR |
-| P&L non realizzato | +57.10 EUR |
-| P&L realizzato totale | +1253.86 EUR |
+| Balance | 2840.54 EUR |
+| Equity | 2900.48 EUR |
+| P&L non realizzato | +59.94 EUR |
+| P&L realizzato totale | +1225.31 EUR |
 | Posizioni aperte | 4 |
-| Trade chiusi totali | 470 (358W / 112L) |
-| Win Rate | 76.2% |
+| Trade chiusi totali | 472 (358W / 114L) |
+| Win Rate | 75.8% |
 
 ---
 
@@ -22,19 +22,19 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Extra | 1 | -8.06 EUR | -0.28% |
-| TRFX Signal | 3 | +65.16 EUR | +2.27% |
-| **Totale** | **4** | **+57.10 EUR** | **+1.99%** |
+| TRFX Extra | 1 | -8.16 EUR | -0.29% |
+| TRFX Signal | 3 | +68.10 EUR | +2.40% |
+| **Totale** | **4** | **+59.94 EUR** | **+2.11%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| AUDNZD | Sell | 0.02 | 1.22000 | 1.22752 | -8.06 EUR | -75.2 | 1.25500 | 1.17000 | TRFX_EXTRA |
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59604 | +23.19 EUR | 94.6 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59604 | +13.10 EUR | 51.2 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59604 | +28.87 EUR | 125.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| AUDNZD | Sell | 0.02 | 1.22000 | 1.22763 | -8.16 EUR | -76.3 | 1.25500 | 1.17000 | TRFX_EXTRA |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59650 | +24.17 EUR | 99.2 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59650 | +14.09 EUR | 55.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59650 | +29.84 EUR | 130.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
 
 ---
 
