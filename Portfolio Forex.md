@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 03/12/2026 00:58 UTC*
+*Aggiornato: 03/12/2026 01:28 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,8 +9,8 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2877.12 EUR |
-| Equity | 2943.89 EUR |
-| P&L non realizzato | +66.77 EUR |
+| Equity | 2944.06 EUR |
+| P&L non realizzato | +66.94 EUR |
 | P&L realizzato totale | +1261.89 EUR |
 | Posizioni aperte | 4 |
 | Trade chiusi totali | 464 (355W / 109L) |
@@ -22,19 +22,19 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Extra | 1 | -3.11 EUR | -0.11% |
-| TRFX Signal | 3 | +69.88 EUR | +2.43% |
-| **Totale** | **4** | **+66.77 EUR** | **+2.32%** |
+| TRFX Extra | 1 | -4.76 EUR | -0.17% |
+| TRFX Signal | 3 | +71.56 EUR | +2.49% |
+| **Totale** | **4** | **+66.80 EUR** | **+2.32%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| AUDNZD | Sell | 0.02 | 1.22000 | 1.22255 | -3.11 EUR | -25.5 | 1.25500 | 1.17000 | TRFX_EXTRA |
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59677 | +24.76 EUR | 101.9 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59677 | +14.68 EUR | 58.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59677 | +30.44 EUR | 132.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| AUDNZD | Sell | 0.02 | 1.22000 | 1.22420 | -4.76 EUR | -42.0 | 1.25500 | 1.17000 | TRFX_EXTRA |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59703 | +25.32 EUR | 104.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59703 | +15.24 EUR | 61.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59703 | +31.00 EUR | 135.4 | 0.55000 | 0.63100 | TRFX_SIGNALS |
 
 ---
 
