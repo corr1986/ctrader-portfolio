@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 03/12/2026 07:58 UTC*
+*Aggiornato: 03/12/2026 08:58 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,8 +9,8 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2891.03 EUR |
-| Equity | 2978.37 EUR |
-| P&L non realizzato | +87.34 EUR |
+| Equity | 2976.06 EUR |
+| P&L non realizzato | +85.03 EUR |
 | P&L realizzato totale | +1275.80 EUR |
 | Posizioni aperte | 5 |
 | Trade chiusi totali | 465 (356W / 109L) |
@@ -23,20 +23,20 @@
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
 | TRFX Extra | 1 | -7.98 EUR | -0.28% |
-| TRFX Signal | 3 | +72.34 EUR | +2.50% |
-| Altro | 1 | +22.98 EUR | +0.79% |
-| **Totale** | **5** | **+87.34 EUR** | **+3.02%** |
+| TRFX Signal | 3 | +66.10 EUR | +2.29% |
+| Altro | 1 | +26.91 EUR | +0.93% |
+| **Totale** | **5** | **+85.03 EUR** | **+2.94%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| AUDNZD | Sell | 0.02 | 1.22000 | 1.22743 | -7.98 EUR | -74.3 | 1.25500 | 1.17000 | TRFX_EXTRA |
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59716 | +25.58 EUR | 105.8 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59716 | +15.51 EUR | 62.4 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59716 | +31.25 EUR | 136.7 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| XAUUSD | Sell | 0.01 | 3685.01000 | 3660.09000 | +22.98 EUR | 2492.0 | 3684.85000 | 3600.00000 | — |
+| AUDNZD | Sell | 0.02 | 1.22000 | 1.22744 | -7.98 EUR | -74.4 | 1.25500 | 1.17000 | TRFX_EXTRA |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59619 | +23.50 EUR | 96.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59619 | +13.42 EUR | 52.7 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59619 | +29.18 EUR | 127.0 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| XAUUSD | Sell | 0.01 | 3685.01000 | 3655.83000 | +26.91 EUR | 2918.0 | 3684.85000 | 3600.00000 | — |
 
 ---
 
