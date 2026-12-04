@@ -1,5 +1,5 @@
 # Portfolio Forex — cTrader
-*Aggiornato: 04/12/2026 05:28 UTC*
+*Aggiornato: 04/12/2026 05:58 UTC*
 
 [📊 Vedi snapshot JSON su GitHub](https://github.com/corr1986/ctrader-portfolio/blob/main/account_snapshot.json)
 
@@ -9,10 +9,10 @@
 | Voce | Valore |
 |---|---|
 | Balance | 2840.54 EUR |
-| Equity | 2904.27 EUR |
-| P&L non realizzato | +63.73 EUR |
+| Equity | 2907.66 EUR |
+| P&L non realizzato | +67.12 EUR |
 | P&L realizzato totale | +1225.31 EUR |
-| Posizioni aperte | 4 |
+| Posizioni aperte | 6 |
 | Trade chiusi totali | 472 (358W / 114L) |
 | Win Rate | 75.8% |
 
@@ -22,19 +22,22 @@
 *P&L non realizzato delle posizioni aperte, % sul balance del conto.*
 | Strategia | Pos | P&L | % su balance |
 |---|---|---|---|
-| TRFX Extra | 1 | -4.53 EUR | -0.16% |
-| TRFX Signal | 3 | +68.26 EUR | +2.40% |
-| **Totale** | **4** | **+63.73 EUR** | **+2.24%** |
+| TRFX Extra | 1 | -3.41 EUR | -0.12% |
+| TRFX Signal | 3 | +67.93 EUR | +2.39% |
+| Altro | 2 | +2.60 EUR | +0.09% |
+| **Totale** | **6** | **+67.12 EUR** | **+2.36%** |
 
 ---
 
 ## Posizioni aperte
 | Symbol | Dir | Lotti | Entry | Corrente | P&L | Pips | SL | TP | Label |
 |---|---|---|---|---|---|---|---|---|---|
-| AUDNZD | Sell | 0.02 | 1.22000 | 1.22387 | -4.53 EUR | -38.7 | 1.25500 | 1.17000 | TRFX_EXTRA |
-| CADCHF | Buy | 0.02 | 0.58658 | 0.59649 | +24.22 EUR | 99.1 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.59092 | 0.59649 | +14.14 EUR | 55.7 | 0.55000 | 0.63100 | TRFX_SIGNALS |
-| CADCHF | Buy | 0.02 | 0.58349 | 0.59649 | +29.90 EUR | 130.0 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| AUDNZD | Sell | 0.02 | 1.22000 | 1.22275 | -3.41 EUR | -27.5 | 1.25500 | 1.17000 | TRFX_EXTRA |
+| CADCHF | Buy | 0.02 | 0.58658 | 0.59644 | +24.11 EUR | 98.6 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.59092 | 0.59644 | +14.03 EUR | 55.2 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| CADCHF | Buy | 0.02 | 0.58349 | 0.59644 | +29.79 EUR | 129.5 | 0.55000 | 0.63100 | TRFX_SIGNALS |
+| GBPUSD | Buy | 0.07 | 1.29484 | 1.29510 | +1.30 EUR | 2.6 | 1.29300 | 1.30950 | FoundXGold |
+| GBPUSD | Buy | 0.07 | 1.29484 | 1.29510 | +1.30 EUR | 2.6 | 1.29300 | 1.29650 | FoundXGold |
 
 ---
 
